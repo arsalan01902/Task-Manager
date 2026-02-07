@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+
+<body>
+<div class="container">
+
+<h1>Task Manager</h1>
+
+<form action="/create" method="post">
+  <input type="text" name="title" placeholder="Task Title" required />
+  <textarea name="details" placeholder="Write your task..." required></textarea>
+  <input type="submit" value="Create Task" />
+</form>
+
+<div class="task-list">
+  <% if (files.length > 0) { %>
+    <% files.forEach(function(val) { %>
+
+      <div class="task-card">
+        <div class="task-title">
+          <h3><%= val.replace(".txt","") %></h3>
+        </div>
+
+        <div class="task-actions">
+          <a class="read-btn" href="/files/<%= val %>">Read</a>
+          <a class="edit-btn" href="/edit/<%= val %>">Edit</a>
+        </div>
+      </div>
+
+    <% }) %>
+  <% } else { %>
+    <h3>No tasks yet</h3>
+  <% } %>
+</div>
+
+</div>
+</body>
+</html>

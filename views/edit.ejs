@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Task</title>
+  <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+
+<body>
+<div class="container edit-card">
+  <a class="back-link" href="/">← Go back</a>
+
+  <form action="/edit" method="post">
+    <input type="text" name="previous" value="<%= filename %>" readonly />
+    <input type="text" name="new" placeholder="Enter new name" required />
+    <input type="submit" value="Rename Task" />
+  </form>
+</div>
+</body>
+</html>

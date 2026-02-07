@@ -1,0 +1,169 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #dce5f2);
+  min-height: 100vh;
+  color: #333;
+  padding: 40px 20px;
+}
+
+/* Container */
+.container {
+  max-width: 850px;
+  margin: auto;
+}
+
+/* Headings */
+h1 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Form styling */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  border-color: #4a90e2;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.12);
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Button */
+input[type="submit"] {
+  background: #4a90e2;
+  border: none;
+  color: white;
+  padding: 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  width: 100%;
+}
+
+input[type="submit"]:hover {
+  background: #357bd8;
+}
+
+/* Task list */
+.task-list {
+  display: grid;
+  gap: 15px;
+}
+
+/* Task card */
+.task-card {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+  transition: 0.2s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.09);
+}
+
+/* Title section */
+.task-title {
+  margin-bottom: 12px;
+}
+
+.task-title h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Buttons section */
+.task-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+.read-btn,
+.edit-btn {
+  text-decoration: none;
+  color: white;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.read-btn {
+  background: #4a90e2;
+}
+
+.read-btn:hover {
+  background: #357bd8;
+}
+
+.edit-btn {
+  background: #6c7ae0;
+}
+
+.edit-btn:hover {
+  background: #5563d3;
+}
+
+/* Back link */
+.back-link {
+  display: inline-block;
+  margin-bottom: 15px;
+  text-decoration: none;
+  color: #4a90e2;
+  font-size: 14px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Show page card */
+.file-view {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Edit page container */
+.edit-card {
+  max-width: 500px;
+  margin: auto;
+}
